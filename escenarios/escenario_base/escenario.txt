@@ -1,0 +1,2 @@
+# horizonte;dt;inventario_inicial;politica
+480;1;20;1
